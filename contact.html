@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Contacter Taha El Mouhaddeb – formulaire de contact.">
+  <title>Contact — Taha El Mouhaddeb</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!--navigation -->
+  <nav>
+    <a class="nav-logo" href="index.html">TEM<span>.</span></a>
+    <ul class="nav-links">
+      <li><a href="index.html">Accueil</a></li>
+      <li><a href="about.html">À propos</a></li>
+      <li><a href="projects.html">Projets</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+    <button class="hamburger" aria-label="Ouvrir le menu">
+      <span></span><span></span><span></span>
+    </button>
+  </nav>
+
+  <main class="page">
+
+    <!-- en tete-->
+    <section>
+      <div class="section-header fade-up">
+        <span class="section-tag">Discutons !</span>
+        <h1 class="section-title">Me <span>contacter</span></h1>
+        <div class="divider"></div>
+        <p style="color:var(--text-muted);margin-top:14px;max-width:520px;font-size:0.95rem;">
+          Tu as une question, une idée de projet ou une opportunité de stage ? 
+          N'hésite pas à m'envoyer un message, je réponds généralement sous 24 h.
+        </p>
+      </div>
+
+      <!--Layout : info+ formulaire-->
+      <div class="contact-layout">
+
+        <!-- Colonne gauche: coordonnées -->
+        <div class="fade-up delay-1">
+
+          <div class="contact-info-card">
+            <h2>Coordonnées</h2>
+            <p>
+              Disponible pour des stages, des projets collaboratifs 
+              et toute opportunité tech intéressante à Casablanca ou à distance.
+            </p>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">📧</div>
+              <div>
+                <div class="contact-item-label">Email</div>
+                <div class="contact-item-value">
+                  <a href="mailto:elmouhaddebtaha@gmail.com">elmouhaddebtaha@gmail.com</a>
+                </div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">📱</div>
+              <div>
+                <div class="contact-item-label">Téléphone</div>
+                <div class="contact-item-value">+212 6 39 95 66 17</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">📍</div>
+              <div>
+                <div class="contact-item-label">Localisation</div>
+                <div class="contact-item-value">Casablanca, Maroc</div>
+              </div>
+            </div>
+
+            <div class="contact-item">
+              <div class="contact-item-icon">🎓</div>
+              <div>
+                <div class="contact-item-label">École</div>
+                <div class="contact-item-value">EMSI Casablanca</div>
+              </div>
+            </div>
+
+          </div><!--contact-info-card -->
+
+          <!-- Disponibilité -->
+          <div class="about-card" style="margin-top:20px;text-align:center;">
+            <div style="font-size:2rem;margin-bottom:8px;">✅</div>
+            <h3 style="margin-bottom:6px;font-size:1rem;">Disponible</h3>
+            <p style="color:var(--text-muted);font-size:0.85rem;">
+              Ouvert aux stages, projets et hackathons
+            </p>
+          </div>
+
+        </div><!-- /left column -->
+
+        <!-- Colonne droite :formulaire -->
+        <div class="fade-up delay-2">
+          <div class="contact-form-card">
+            <h3>Envoyer un message</h3>
+
+            <!-- Formulaire -->
+            <form id="contactForm" novalidate>
+
+              <!-- Ligne prénom/ nom -->
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="firstName">Prénom *</label>
+                  <input
+                    type="text"
+                    id="firstName"
+                    name="firstName"
+                    placeholder="Votre prénom"
+                    required
+                  >
+                  <span class="field-error"></span>
+                </div>
+                <div class="form-group">
+                  <label for="lastName">Nom *</label>
+                  <input
+                    type="text"
+                    id="lastName"
+                    name="lastName"
+                    placeholder="Votre nom"
+                    required
+                  >
+                  <span class="field-error"></span>
+                </div>
+              </div>
+
+              <!-- Email -->
+              <div class="form-group">
+                <label for="email">Email *</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="votre@email.com"
+                  required
+                >
+                <span class="field-error"></span>
+              </div>
+
+              <!-- Sujet -->
+              <div class="form-group">
+                <label for="subject">Sujet *</label>
+                <input
+                  type="text"
+                  id="subject"
+                  name="subject"
+                  placeholder="Ex: Proposition de stage, Collaboration..."
+                  required
+                >
+                <span class="field-error"></span>
+              </div>
+
+              <!-- Message -->
+              <div class="form-group">
+                <label for="message">Message *</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  placeholder="Décrivez votre projet ou votre demande..."
+                  required
+                ></textarea>
+                <span class="field-error"></span>
+              </div>
+
+              <!-- Bouton d'envoi -->
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;">
+                Envoyer le message ✉️
+              </button>
+
+            </form>
+
+            <!-- Message de succès affiché par JS -->
+            <div class="form-success">
+              <span class="success-icon">🎉</span>
+              <h4>Message envoyé !</h4>
+              <p>
+                Merci pour votre message. Je vous répondrai dans les meilleurs délais.
+              </p>
+            </div>
+
+          </div><!-- /contact-form-card -->
+        </div><!-- /right column -->
+
+      </div><!-- /contact-layout -->
+    </section>
+
+  </main>
+
+  <!-- footer -->
+  <footer>
+    <span class="footer-logo">TEM.</span>
+    <span class="footer-copy">© 2025 Taha El Mouhaddeb</span>
+    <div class="footer-links">
+      <a href="index.html">Accueil</a>
+      <a href="about.html">À propos</a>
+      <a href="projects.html">Projets</a>
+    </div>
+  </footer>
+
+  <button id="scrollTop" aria-label="Retour en haut">↑</button>
+  <script src="js/script.js"></script>
+</body>
+</html>
